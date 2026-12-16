@@ -39,3 +39,16 @@ print("sorted in place:", nums)
 print("length:", len(nums))
 print("max:", max(nums), "min:", min(nums), "sum:", sum(nums))
 print("is 8 in list?", 8 in nums)
+#exercise
+scores = [45, 82, 67, 91, 38, 76]
+print(scores[-3::])
+print(scores[::-1])
+print(scores[1::2])
+print(scores[len(scores)//2-1:len(scores)//2+1])
+#exercise 1.2
+b=sorted(scores,reverse=True)
+print(b[3:])
+a = [3, 1, 2]
+b = a.sort()
+print(a)
+print(b)#sorts A and returns NONE
