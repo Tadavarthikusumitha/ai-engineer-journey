@@ -8,3 +8,11 @@ neg:    -6  -5  -4  -3  -2  -1
 slicing: this is like accessing, like adding or removing or getting a certain part of list
 nums[0:4]-> we get values from 0 to 3
 we can also keep the step size to skip values in  between.
+TUPLES->it is a like a list but immutable, we cannot change values
+tuples are defined in this brackets '()'
+3. The "same address" trap (references)
+
+In Python, a variable is a label that points to an object, not a box that holds a copy.
+
+b = a → both labels point to the same list. Change one and you "change both".
+To get a separate copy, use a.copy() or a[:].
