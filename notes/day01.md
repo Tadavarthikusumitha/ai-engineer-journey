@@ -23,3 +23,5 @@ An empty set is set(). Writing {} gives you a dict.
 ## Revisit
 - Contains Duplicate (#217): re-solve from scratch on Day 4
   - Mistakes: return False inside loop, used index i instead of nums[i]
+  dictionaries- key value pairs
+comprehensions: a one line way to build a list , dict or a set from loop
