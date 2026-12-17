@@ -20,3 +20,6 @@ DAY 2 -SETS
 set holds unique items with no ordered
 Checking x in set is O(1), which is instant, while x in list is O(n)
 An empty set is set(). Writing {} gives you a dict.
+## Revisit
+- Contains Duplicate (#217): re-solve from scratch on Day 4
+  - Mistakes: return False inside loop, used index i instead of nums[i]
