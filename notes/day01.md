@@ -16,3 +16,7 @@ In Python, a variable is a label that points to an object, not a box that holds 
 
 b = a → both labels point to the same list. Change one and you "change both".
 To get a separate copy, use a.copy() or a[:].
+DAY 2 -SETS
+set holds unique items with no ordered
+Checking x in set is O(1), which is instant, while x in list is O(n)
+An empty set is set(). Writing {} gives you a dict.
