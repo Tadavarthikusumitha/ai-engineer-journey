@@ -25,3 +25,18 @@ An empty set is set(). Writing {} gives you a dict.
   - Mistakes: return False inside loop, used index i instead of nums[i]
   dictionaries- key value pairs
 comprehensions: a one line way to build a list , dict or a set from loop
+functions
+args-> when we dont know the number of normal numbers or arguments user sends we can use *args
+function kusu(*args):
+  print(sum(*args))
+kusu(10,20,30,40)
+kwargs= acepts multiple named arguments
+function kwarg(*kwargs):
+  print(*kwargs)
+kwarg(name=10,kusu=10)
+lambda function:A lambda is a tiny function written in one line, without a name.
+add= lambda a,b a+b
+add(2,3)
+Where lambdas are actually used
+
+You rarely store a lambda in a variable. Their real use is as a quick throwaway function passed into another function, especially for key=
